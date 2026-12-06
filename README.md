@@ -172,6 +172,7 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 
 - Try to hack the challenges on Hack the Box: https://hackthebox.com
 - Practice on vulnerable machines on Vulnhub: https://vulnhub.com
+- Look up known exploited CVEs and NVD severity records with [CISA KEV and NVD CVE Vulnerability MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) (free MCP server, no API key required)
 ### Youtube:
 - Ethical Hacking Part 1: https://www.youtube.com/watch?v=3FNYvj2U0HM&ab_channel=TheCyberMentor
 - Ethical Hacking Part 2: https://www.youtube.com/watch?v=sH4JCwjybGs&ab_channel=TheCyberMentor
