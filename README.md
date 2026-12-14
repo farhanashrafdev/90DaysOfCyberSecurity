@@ -100,6 +100,7 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 
 ### Additional Practice:  
 - Complete any related practice questions or exercises. 
+- [Free Security+ practice questions and PBQs for SY0-701 and SY0-801](https://cert900.com/comptia-security-plus-practice-test)  
 
 ## Day 15-28: Linux
 - Browse through the Linux Journey tutorials: https://linuxjourney.com/
