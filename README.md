@@ -206,6 +206,7 @@ Before using any AI CLI, redact sensitive personal data in `cv.md` (for example 
 - [French / Francais](translations/french/README.md)
 - [Hindi / हिंदी](translations/hindi/README.md)
 - [Portuguese / Portugues](translations/portuguese/README.md)
+- [Romanian / Română](translations/romanian/README.md)
 - [Russian / Русский](translations/russian/README.md)
 - [Spanish / Espanol](translations/spanish/README.md)
 
