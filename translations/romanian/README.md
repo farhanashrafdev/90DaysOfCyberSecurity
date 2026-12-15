@@ -4,10 +4,10 @@
 
 Bine ai venit la provocarea de 90 de zile în securitate cibernetică! Acest repository oferă un plan de studiu structurat pe 90 de zile, în ritmul tău propriu, conceput pentru a ajuta cursanții să își construiască o bază solidă în securitate cibernetică. Fie că ești un începător care dorește să intre în domeniu sau un profesionist care vrea să își perfecționeze abilitățile, acest ghid oferă o gamă largă de resurse atent selectate, sarcini practice și materiale de învățare.
 
-## Tabla de Contenidos
+## Cuprins
 
 - [Introducere](#introducere)
-- [Obiective și public țintă](#obiective-public-tinta)
+- [Obiective și public țintă](#obiective-și-public-țintă)
 - [Plan zilnic](#plan-zilnic)
 - [Contribuții](#contributii)
 
