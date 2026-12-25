@@ -93,12 +93,14 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 ## Day 8-14: Security+  
 
 ### Strongly Recommend Professor Messer's:  
-- Watch the videos from Professor Messer's [SY0-701 Playlist](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)  
+- Watch the videos from Professor Messer's [SY0-701 Playlist](https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv)
 
 ### Another Alternative You Can Use:  
+- Watch No Filter Cyber's SY0-801 38 videos [SY0-801 Playlist](https://www.youtube.com/playlist?list=PLEdYFvKRq3Vw)
 - Watch Pete Zerger's [SY0-701 Playlist](https://www.youtube.com/watch?v=1E7pI7PB4KI&list=PL7XJSuT7Dq_UDJgYoQGIW9viwM5hc4C7n)  
 
-### Additional Practice:  
+### Additional Practice:
+- Practice with No Filter Cyber's free timed [Security+ and CISSP questions](https://nofiltercyber.com/range/), with feedback on each answer.
 - Complete any related practice questions or exercises. 
 
 ## Day 15-28: Linux
