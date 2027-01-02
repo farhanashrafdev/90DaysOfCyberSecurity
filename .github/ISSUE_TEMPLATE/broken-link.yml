@@ -1,0 +1,22 @@
+name: Broken or outdated link
+description: Report a resource learners can no longer use
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Day range or section and language
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Original URL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Mention errors, paywalls or redirects and suggest a replacement if available.
+    validations:
+      required: true
